@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A6EFC"/>
+      <stop offset="100%" style="stop-color:#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(100, 80)">
+    <rect width="80" height="80" rx="20" fill="#1A6EFC"/>
+    <path d="M20 40L35 55L60 20" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="60" cy="20" r="10" fill="#FF6B35"/>
+  </g>
+  <text x="100" y="220" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#fff">ProjectGenie</text>
+  <text x="100" y="300" font-family="Arial, sans-serif" font-size="36" fill="#94A3B8">AI Academic Writing for Nigerian Students</text>
+  <text x="100" y="380" font-family="Arial, sans-serif" font-size="28" fill="#CBD5E1">Write theses, assignments, research proposals</text>
+  <text x="100" y="430" font-family="Arial, sans-serif" font-size="28" fill="#CBD5E1">with Claude AI precision</text>
+  <g transform="translate(100, 500)">
+    <rect width="30" height="30" rx="6" fill="#22C55E"/>
+    <text x="45" y="22" font-family="Arial, sans-serif" font-size="18" fill="#fff">✓</text>
+    <text x="85" y="22" font-family="Arial, sans-serif" font-size="20" fill="#CBD5E1">Nigerian University Standards</text>
+  </g>
+  <g transform="translate(100, 550)">
+    <rect width="30" height="30" rx="6" fill="#22C55E"/>
+    <text x="45" y="22" font-family="Arial, sans-serif" font-size="18" fill="#fff">✓</text>
+    <text x="85" y="22" font-family="Arial, sans-serif" font-size="20" fill="#CBD5E1">Auto Referencing (APA, MLA, Harvard)</text>
+  </g>
+  <g transform="translate(100, 600)">
+    <rect width="30" height="30" rx="6" fill="#22C55E"/>
+    <text x="45" y="22" font-family="Arial, sans-serif" font-size="18" fill="#fff">✓</text>
+    <text x="85" y="22" font-family="Arial, sans-serif" font-size="20" fill="#CBD5E1">Humanized Content, Lower AI Detection</text>
+  </g>
+</svg>
