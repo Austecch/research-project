@@ -1,5 +1,11 @@
 # ProjectGenie Deployment Guide
 
+**DEPLOYED URLs:**
+- **Frontend**: https://research-project-zeta.vercel.app
+- **Backend**: https://research-project-production-1a50.up.railway.app
+
+---
+
 This guide walks through deploying ProjectGenie to production.
 
 ---
@@ -96,11 +102,19 @@ npx prisma migrate deploy
 npx prisma db seed
 ```
 
+**TODAY'S COMMANDS:**
+```bash
+npx prisma migrate deploy
+npx prisma db seed
+```
+
 ### 2.5 Get Backend URL
 
 1. In Railway dashboard, go to "Settings" → "Domains"
 2. Click "Generate Domain" (e.g., `projectgenie-api.railway.app`)
 3. Copy the URL
+
+**Current Backend URL:** https://research-project-production-1a50.up.railway.app
 
 ---
 
@@ -191,9 +205,9 @@ git add . && git commit -m "update" && git push
 ```
 PORT=4000
 NODE_ENV=production
-DATABASE_URL=postgresql://...
-JWT_SECRET=...
-FRONTEND_URL=https://projectgenie.vercel.app
+DATABASE_URL=postgres://postgres:pwd-10125-979-0-0-fde2c6ca-05c0-4b5b-9a4c-d0c6a2649e2b@stopway.proxy.rlbase.com:5432
+JWT_SECRET=xY9zK2m4randomkey2024
+FRONTEND_URL=https://research-project-zeta.vercel.app
 ANTHROPIC_API_KEY=sk-ant-...
 STRIPE_SECRET_KEY=sk_test_...
 R2_ACCOUNT_ID=...
@@ -203,6 +217,6 @@ R2_SECRET_ACCESS_KEY=...
 
 ### Vercel (.env)
 ```
-NEXT_PUBLIC_API_URL=https://projectgenie-api.railway.app
+NEXT_PUBLIC_API_URL=https://research-project-production-1a50.up.railway.app
 NEXT_PUBLIC_SENTRY_DSN=https://...
 ```

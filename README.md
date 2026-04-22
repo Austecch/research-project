@@ -132,8 +132,12 @@ ProjectGenie is a full-stack web application that helps Nigerian university stud
 - [x] SEO: metadata, Open Graph, sitemap
 - [ ] Vercel Analytics or Plausible
 - [x] Sentry error tracking
-- [ ] Deploy frontend to Vercel
-- [ ] Deploy backend to Railway
+- [x] Deploy frontend to Vercel ✅
+- [x] Deploy backend to Railway ✅
+
+**Live URLs:**
+- Frontend: https://research-project-zeta.vercel.app
+- Backend: https://research-project-production-1a50.up.railway.app
 
 See [DEPLOY.md](./DEPLOY.md) for full deployment guide.
 
